@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Christmas Game</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Montserrat+Alternates:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Parisienne&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <!-- MAIN CONTAINER -->
+    <div class="container">
+      <!-- HEADER SECTION-->
+      <header>
+        <h1>🎄 Christmas Match Game</h1>
+        <div class="timer">Time Left: 60s</div>
+      </header>
+
+      <!-- MAIN SECTION -->
+      <main>
+        <section class="game-board">
+          <button class="card" data-icon="tree">
+            <div class="front">❄</div>
+            <div class="back">🎄</div>
+          </button>
+
+          <button class="card" data-icon="deer">
+            <div class="front">❄</div>
+            <div class="back">🦌</div>
+          </button>
+
+          <button class="card" data-icon="gift">
+            <div class="front">❄</div>
+            <div class="back">🎁</div>
+          </button>
+
+          <button class="card" data-icon="deer">
+            <div class="front">❄</div>
+            <div class="back">🦌</div>
+          </button>
+
+          <button class="card" data-icon="bell">
+            <div class="front">❄</div>
+            <div class="back">🔔</div>
+          </button>
+
+          <button class="card" data-icon="snow">
+            <div class="front">❄</div>
+            <div class="back">⛄</div>
+          </button>
+
+          <button class="card" data-icon="santa">
+            <div class="front">❄</div>
+            <div class="back">🎅🏻</div>
+          </button>
+
+          <button class="card" data-icon="gift">
+            <div class="front">❄</div>
+            <div class="back">🎁</div>
+          </button>
+
+          <button class="card" data-icon="santa">
+            <div class="front">❄</div>
+            <div class="back">🎅🏻</div>
+          </button>
+
+          <button class="card" data-icon="bell">
+            <div class="front">❄</div>
+            <div class="back">🔔</div>
+          </button>
+
+          <button class="card" data-icon="tree">
+            <div class="front">❄</div>
+            <div class="back">🎄</div>
+          </button>
+
+          <button class="card" data-icon="snow">
+            <div class="front">❄</div>
+            <div class="back">⛄</div>
+          </button>
+        </section>
+      </main>
+
+      <!--WINNER-->
+      <div class="winner-overlay" id="winner">
+        <div class="winner-box">
+          <h2>🎉 BOOM! YOU WON! 🎉</h2>
+          <p>Christmas magic complete ✨</p>
+          <button id="playAgain">Play Again</button>
+        </div>
+      </div>
+
+      <!-- FOOTER SECTION -->
+      <footer>
+        <button class="reset-btn">New Game</button>
+      </footer>
+    </div>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
